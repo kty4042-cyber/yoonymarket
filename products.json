@@ -1,1 +1,35 @@
-[]
+[
+  {
+    "id": "p001",
+    "number": 1,
+    "title": "단미 고구마 듀얼 손난로 보조배터리 전기 핫팩 충전식 주머니 난로 2p, 밤고구마, DA-SPOTATO",
+    "category": "가전/디지털",
+    "summary": "밤고구마 캐릭터 충전식 손난로 보조배터리 2개 세트 · 56% 할인 27,700원 (정가 63,800원)",
+    "badge": "56% 특가",
+    "image": "./images/dami-handwarmer.jpg",
+    "url": "https://link.coupang.com/a/jzRyIovhZs",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "p002",
+    "number": 2,
+    "title": "휘슬러 에센 레드 실리콘 볶음스푼, 혼합 색상, 1개",
+    "category": "생활/주방",
+    "summary": "휘슬러 에센 레드 실리콘 볶음스푼 · 71% 할인 15,990원 (정가 56,000원)",
+    "badge": "71% 특가",
+    "image": "./images/huissler-spoon.jpg",
+    "url": "https://link.coupang.com/a/jzRAyDtybQ",
+    "date": "2026-12-18"
+  },
+  {
+    "id": "p003",
+    "number": 3,
+    "title": "코멧 순백 3겹 라벤더 바닐라 롤화장지, 30m, 30개입, 1개",
+    "category": "식품/생필품",
+    "summary": "3겹 라벤더 바닐라 향 롤화장지 30m × 30개입 · 39% 할인 11,990원 (정가 19,900원)",
+    "badge": "39% 특가",
+    "image": "./images/comet-toilet-paper.jpg",
+    "url": "https://link.coupang.com/a/jzRBkIYWOa",
+    "date": "2026-12-18"
+  }
+]
