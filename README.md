@@ -57,12 +57,16 @@ GitHub Pages로 배포되며, **`products.json`만 수정해서 push하면 페�
 
 ## git push 후
 
+GitHub Pages는 이 저장소의 **`gh-pages` 브랜치**에서 배포됩니다. (기본 브랜치 `main`에는 같은 내용이 사본으로 있음)
+이 저장소의 로컬 git에는 `git push` 한 번으로 `main`과 `gh-pages`에 함께 올라가도록 설정되어 있습니다.
+
 ```bash
 cd projects/yoonymarket
 # products.json 수정 후
-git add products.json
+git add -A
 git commit -m "Add product #1"
-git push origin main
+git push
 ```
 
-GitHub Pages가 `main` 브랜치 루트를 그대로 배포합니다. (별도 빌드 과정 없음)
+또는 `./publish.sh "Add product #1"` 을 실행하면 커밋과 두 브랜치 push를 한 번에 합니다.
+push 후 1~2분 안에 https://kty4042-cyber.github.io/yoonymarket/ 에 반영됩니다.
