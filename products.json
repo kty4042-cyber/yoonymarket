@@ -64,5 +64,16 @@
     "image": "./images/miraclemuse-cream.png",
     "url": "https://naver.me/GFsJwcae",
     "date": "2026-12-21"
+  },
+  {
+    "id": "p007",
+    "number": 7,
+    "title": "애플 맥미니 M6 (CPU 12코어/GPU 12코어) 16GB 512GB MHQL4KH/A",
+    "category": "가전/디지털",
+    "summary": "애플 공식 브랜드스토어 · 1% 할인 1,805,020원 (정가 1,839,000원) · 무료배송 · 네이버 내일배송 · 최대 적립 포인트 94,450원 (멤버십 최대 5% 추가 적립) · 평점 5.0 (리뷰 16건)",
+    "badge": "1% 할인 · 네이버 쇼핑 커넥트",
+    "image": "./images/mac-mini-m6.png",
+    "url": "https://naver.me/xVRv4AOo",
+    "date": "2026-12-21"
   }
 ]
