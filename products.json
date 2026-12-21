@@ -31,5 +31,27 @@
     "image": "./images/comet-toilet-paper.jpg",
     "url": "https://link.coupang.com/a/jzRBkIYWOa",
     "date": "2026-12-18"
+  },
+  {
+    "id": "p004",
+    "number": 4,
+    "title": "애플 아이폰 18 프로 자급제 256GB, 실버",
+    "category": "가전/디지털",
+    "summary": "애플 공식 브랜드스토어 · 1,990,000원 · 무료배송 · 네이버 내일배송 · 최대 적립 포인트 99,850원 (멤버십 최대 5% 40,000원 등) · 평점 4.91 (리뷰 5,207건)",
+    "badge": "네이버 쇼핑 커넥트 · 최대 99,850원 적립",
+    "image": "./images/iphone18-pro.png",
+    "url": "https://naver.me/xUZskAn8",
+    "date": "2026-12-21"
+  },
+  {
+    "id": "p005",
+    "number": 5,
+    "title": "애플 에어팟 프로 3 블루투스 무선 이어폰 MFHP4KH/A",
+    "category": "가전/디지털",
+    "summary": "애플 공식 브랜드스토어 · 10% 할인 330,250원 (정가 369,000원) · 무료배송 · 네이버 내일배송 · 최대 적립 포인트 53,410원 · 평점 4.92 (리뷰 17,831건)",
+    "badge": "10% 할인 · 네이버 쇼핑 커넥트",
+    "image": "./images/airpods-pro3.png",
+    "url": "https://naver.me/xXnFBaQl",
+    "date": "2026-12-21"
   }
 ]

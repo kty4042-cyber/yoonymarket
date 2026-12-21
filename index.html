@@ -598,7 +598,7 @@
         </a>
       </div>
       <p class="intro">생활용품부터 주방, 식품, 가전까지. 유니마켓이 매일 꼼꼼히 골라온 가성비 특가를 한곳에 모아 소개합니다.</p>
-      <p class="top-disclosure" style="margin:12px 0 0;padding:10px 12px;border-radius:10px;background:#FFF4F0;color:#4A251B;font-size:13px;font-weight:600;line-height:1.45;border:1px solid #FFD8CC;">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <p class="top-disclosure" style="margin:12px 0 0;padding:10px 12px;border-radius:10px;background:#FFF4F0;color:#4A251B;font-size:13px;font-weight:600;line-height:1.45;border:1px solid #FFD8CC;">이 포스팅은 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
     </header>
 
     <section class="search-wrap" aria-label="상품 검색">
@@ -634,7 +634,7 @@
     </a>
 
     <footer class="footer">
-      <p class="disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+      <p class="disclosure">이 포스팅은 쿠팡 파트너스 및 네이버 쇼핑 커넥트 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
       <p class="copy">© 2026 유니마켓 · @yoonymarket1004</p>
     </footer>
   </div>
@@ -832,11 +832,13 @@
         foot.appendChild(dateEl);
 
         if (p.url) {
-          var a = el('a', 'buy-btn', '쿠팡에서 보기 →');
+          var isNaver = /^https?:\/\/([a-z0-9-]+\.)*naver\.(me|com)\//i.test(p.url);
+          var shopLabel = isNaver ? '네이버' : '쿠팡';
+          var a = el('a', 'buy-btn', shopLabel + '에서 보기 →');
           a.href = p.url;
           a.target = '_blank';
           a.rel = 'noopener noreferrer nofollow sponsored';
-          a.setAttribute('aria-label', p.title + ' 쿠팡에서 보기 (새 창)');
+          a.setAttribute('aria-label', p.title + ' ' + shopLabel + '에서 보기 (새 창)');
           foot.appendChild(a);
         } else {
           var span = el('span', 'buy-btn disabled', '링크 준비 중');
