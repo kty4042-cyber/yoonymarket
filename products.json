@@ -130,5 +130,27 @@
     "image": "./images/happycall-gompot.jpg",
     "url": "https://link.coupang.com/a/jJ64bfdTvE",
     "date": "2026-12-24"
+  },
+  {
+    "id": "p013",
+    "number": 13,
+    "title": "액츠 퍼펙트 실내건조 액상세제 일반용, 2.7L, 1개",
+    "category": "식품/생필품",
+    "summary": "실내건조용 액상세제 2.7L · 50% 할인 7,850원 (정가 15,900원) · 로켓배송 · 평점 5.0 (리뷰 12만 건 이상)",
+    "badge": "50% 특가",
+    "image": "./images/acts-laundry-detergent.jpg",
+    "url": "https://link.coupang.com/a/jKQEGDhRUy",
+    "date": "2026-12-25"
+  },
+  {
+    "id": "p014",
+    "number": 14,
+    "title": "홈플래닛 초음파 가습기 4L, RD210/화이트",
+    "category": "가전/디지털",
+    "summary": "4L 초음파 가습기 (상부급수·다이얼 조절) · 56% 할인 21,780원 (정가 49,500원) · 로켓배송 · 평점 4.5 (리뷰 약 5.2만 건)",
+    "badge": "56% 특가",
+    "image": "./images/homeplanet-humidifier.jpg",
+    "url": "https://link.coupang.com/a/jKQGkQCkIC",
+    "date": "2026-12-25"
   }
 ]
