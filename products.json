@@ -75,5 +75,60 @@
     "image": "./images/mac-mini-m6.png",
     "url": "https://naver.me/xVRv4AOo",
     "date": "2026-12-21"
+  },
+  {
+    "id": "p008",
+    "number": 8,
+    "title": "닌자 프로페셔널 블렌더 2.0, BR201KR",
+    "category": "가전/디지털",
+    "summary": "1200W 3단 블레이드 블렌더 2.1L · 51% 할인 119,900원 (정가 249,000원, 와우회원가) · 로켓배송 무료 · 평점 5.0 (리뷰 1,718건)",
+    "badge": "51% 특가",
+    "image": "./images/ninja-blender-20.jpg",
+    "url": "https://link.coupang.com/a/jJ6ZTWkHcW",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "p009",
+    "number": 9,
+    "title": "곰곰 아메리카노 헤이즐넛, 100개입, 1개, 1g",
+    "category": "식품/생필품",
+    "summary": "스틱형 헤이즐넛 아메리카노 100개입(1g×100) · 45% 할인 9,590원 (정가 17,500원, 와우회원가) · 로켓배송 · 평점 4.5 (리뷰 9,999+건) · 한 잔당 약 96원",
+    "badge": "45% 특가",
+    "image": "./images/gomgom-americano-hazelnut.png",
+    "url": "https://link.coupang.com/a/jJ60Wsn0b6",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "p010",
+    "number": 10,
+    "title": "이노패치 원적외선 근육관절 패치, 1개, 30개입",
+    "category": "건강/생활",
+    "summary": "이노밸런스 원적외선 근육관절 패치 30매입 · 86% 할인 11,700원 (정가 85,900원, 와우회원가) · 평점 4.5 (리뷰 3,165건)",
+    "badge": "86% 특가",
+    "image": "./images/inopatch-joint-patch.png",
+    "url": "https://link.coupang.com/a/jJ617TW6O4",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "p011",
+    "number": 11,
+    "title": "2026년형 NICESUN 고온 스팀청소기 1300W 7in1 멀티 스팀클리너 바닥 욕실 주방 살균 청소, 화이트, STM200",
+    "category": "가전/디지털",
+    "summary": "1300W 고온 스팀청소기 7in1 멀티 구성 (화이트, STM200) · 55% 할인 65,450원 (정가 148,000원, 와우회원가) · 로켓배송 무료 · 평점 4.7 (리뷰 330건)",
+    "badge": "55% 특가",
+    "image": "./images/nicesun-steam-cleaner.png",
+    "url": "https://link.coupang.com/a/jJ629g2Hh6",
+    "date": "2026-12-24"
+  },
+  {
+    "id": "p012",
+    "number": 12,
+    "title": "해피콜 인덕션 넘침방지 3중 IH 스테인레스 곰솥냄비, 24cm, 1개",
+    "category": "생활/주방",
+    "summary": "해피콜 인덕션 넘침방지 3중 IH 스테인레스 곰솥냄비 24cm · 78% 할인 41,470원 (정가 189,600원, 와우회원가) · 로켓배송 무료 · 평점 4.7 (리뷰 2,705건)",
+    "badge": "78% 특가",
+    "image": "./images/happycall-gompot.jpg",
+    "url": "https://link.coupang.com/a/jJ64bfdTvE",
+    "date": "2026-12-24"
   }
 ]
