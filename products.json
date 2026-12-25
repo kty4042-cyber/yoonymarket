@@ -152,5 +152,27 @@
     "image": "./images/homeplanet-humidifier.jpg",
     "url": "https://link.coupang.com/a/jKQGkQCkIC",
     "date": "2026-12-25"
+  },
+  {
+    "id": "p015",
+    "number": 15,
+    "title": "귤탐 당도선별 11Brix 감귤, 2kg(로열과), 1개",
+    "category": "식품/생필품",
+    "summary": "제주감귤 2kg 로열과 (11Brix 당도선별) · 47% 할인 10,990원 (정가 20,900원, 와우회원가·일반 12,990원) · 로켓프레시 · 평점 4.6 (리뷰 약 15.8만 건)",
+    "badge": "47% 특가",
+    "image": "./images/mandarin-2kg.jpg",
+    "url": "https://link.coupang.com/a/jMvxt486RU",
+    "date": "2026-12-26"
+  },
+  {
+    "id": "p016",
+    "number": 16,
+    "title": "피지오겔 데일리 모이스쳐 테라피 페이셜 크림, 75ml, 1개",
+    "category": "뷰티/스킨케어",
+    "summary": "건성·민감성 피부용 데일리 보습 페이셜 크림 75ml · 57% 할인 10,900원 (정가 25,500원, 와우회원가·일반 13,900원) · 로켓배송 · 평점 4.7 (리뷰 약 7.6만 건)",
+    "badge": "57% 특가",
+    "image": "./images/physiogel-cream.png",
+    "url": "https://link.coupang.com/a/jMvzMpeVAO",
+    "date": "2026-12-26"
   }
 ]
