@@ -174,5 +174,27 @@
     "image": "./images/physiogel-cream.png",
     "url": "https://link.coupang.com/a/jMvzMpeVAO",
     "date": "2026-12-26"
+  },
+  {
+    "id": "p017",
+    "number": 17,
+    "title": "세타필 모이스춰라이징 로션, 1.25L, 1개",
+    "category": "뷰티/스킨케어",
+    "summary": "건조한 피부용 대용량 모이스춰라이징 바디 로션 1.25L · 49% 할인 19,730원 (정가 39,000원, 와우회원가·일반 24,730원) · 100ml당 약 1,578원 · 로켓배송 · 평점 4.8 (리뷰 약 26만 건)",
+    "badge": "49% 특가",
+    "image": "./images/cetaphil-lotion-1250ml.jpg",
+    "url": "https://link.coupang.com/a/jOargWOz3k",
+    "date": "2026-12-27"
+  },
+  {
+    "id": "p018",
+    "number": 18,
+    "title": "코카콜라 오리지널, 300ml, 24개",
+    "category": "식품/생필품",
+    "summary": "코카콜라 오리지널 300ml × 24병 · 40% 할인 15,410원 (정가 25,900원, 와우회원가·일반 19,410원) · 1캔당 약 642원(100ml당 약 214원) · 로켓배송 · 평점 5.0 (리뷰 약 12만 건)",
+    "badge": "40% 특가",
+    "image": "./images/coca-cola-300ml-24.jpg",
+    "url": "https://link.coupang.com/a/jOasxLnt6G",
+    "date": "2026-12-27"
   }
 ]
