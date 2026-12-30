@@ -262,5 +262,27 @@
     "image": "./images/persil-laundry-refill-1.8l.jpg",
     "url": "https://link.coupang.com/a/jS9ldxfehw",
     "date": "2026-12-30"
+  },
+  {
+    "id": "p025",
+    "number": 25,
+    "title": "완전두유 검은콩 17곡 고칼슘, 190ml, 60개",
+    "category": "식품/생필품",
+    "summary": "한미 완전두유 검은콩 17곡 고칼슘 190ml × 60팩(총 11.4L) · 50% 할인 19,120원 (정가 38,400원, 골드박스 특가) · 1팩(190ml)당 약 319원(100ml당 약 168원) · 로켓배송 · 평점 5.0 (리뷰 9,999+건, 외부 집계 약 1.4만 건)",
+    "badge": "50% 특가",
+    "image": "./images/sunday-soy-milk-190ml-60.jpg",
+    "url": "https://link.coupang.com/a/jUObobttpA",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "p026",
+    "number": 26,
+    "title": "에너자이저 알카라인 AA 건전지, 18개입, 1개",
+    "category": "생활/주방",
+    "summary": "에너자이저 알카라인 파워 AA 건전지 18개입 · 53% 할인 8,890원 (정가 18,980원, 골드박스 와우회원가·일반 13,080원) · 1개당 약 494원(일반회원가 기준 약 727원) · 로켓배송 · 평점 5.0 (리뷰 9,999+건, 외부 집계 약 4.5만 건)",
+    "badge": "53% 특가",
+    "image": "./images/energizer-aa-battery-18.jpg",
+    "url": "https://link.coupang.com/a/jUOe4bebTM",
+    "date": "2026-12-31"
   }
 ]
